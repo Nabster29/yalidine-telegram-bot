@@ -1,0 +1,24 @@
+# Clés secrètes et données clients : ne jamais publier
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite*
+
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Application construite par INSTALLER.bat
+*.exe
+*.spec
+*.lnk
+/build/
+/dist/
+lancer.bat
+
+# Interface
+ui/node_modules/
+ui/dist/
